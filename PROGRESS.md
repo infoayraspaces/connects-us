@@ -91,6 +91,7 @@ Ver `REVISION-2026-08-12.md` en la raíz del repo para el informe completo.
 - Verificado en producción: `/privacidad/` → 200; `/privacidad` → 301 a `/privacidad/`.
 - Fuente del texto: repo privado `ayra-whatsapp` (`docs/legal/`). Si cambia la política, actualizar allá y copiar aquí.
 - v2 publicada el 24 nov 2026 (§3, §4, §6, §9 y "Última actualización"); `#derechos` y enlace de regreso conservados, verificada en producción.
+- v3 publicada el 14 dic 2026 (aprobada por James): §4 + "estadísticas anónimas" y aviso a Meta de conversaciones que avanzan o arriendan (CAPI); §6 Anthropic también para "revisión interna de la calidad de las conversaciones"; fecha de actualización en el encabezado y en §10. `#derechos` conservado.
 
 ## Pendiente
 
